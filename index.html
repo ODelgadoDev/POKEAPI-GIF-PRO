@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Pokémon + GIFs</title>
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <div class="app">
+    <h1>🔎 Pokémon + GIFs</h1>
+    <div class="search">
+      <input id="pokeInput" placeholder="Ej: pikachu, charizard..." />
+      <button id="searchBtn">Buscar</button>
+    </div>
+
+    <div id="error" class="error" style="display:none;"></div>
+
+    <section id="pokemon" class="card"></section>
+    <section id="gifs" class="grid"></section>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
